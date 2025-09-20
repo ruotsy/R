@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Multiskilled & Independent</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, sans-serif;
+      background: #f9f9f9;
+      color: #222;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 700px;
+      margin: 4rem auto;
+      padding: 0 1rem;
+    }
+    h1, h2 {
+      font-weight: normal;
+    }
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 0.25rem;
+    }
+    h2 {
+      font-size: 1.2rem;
+      margin-top: 2rem;
+      color: #666;
+    }
+    p {
+      margin: 1rem 0;
+    }
+    .section {
+      margin-top: 2rem;
+    }
+    .contact {
+      background: #eee;
+      padding: 1rem;
+      border-radius: 6px;
+      font-size: 0.95rem;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Hello — I'm someone who does things well.</h1>
+    <p>
+      I have a unique set of skills and the drive to do work that matters — in a way that makes sense to me.
+      I’m an impeccable <strong>seamstress</strong>, a skilled <strong>bookkeeper</strong>, and I'm working toward becoming a paid <strong>tax preparer</strong>. I also hold a license in <strong>real estate</strong> and currently work as a licensed assistant, with a natural path toward becoming an agent myself.
+    </p>
+    <p>
+      I don't need more work. In fact, I'd love if someone else could take my place — so I can focus more on doing my own thing, how I want, when I want.
+    </p>
+    <div class="section">
+      <h2>Sewing & Alterations</h2>
+      <p>Precision, detail, and quality. I’ve been sewing longer than I can remember — from custom pieces to alterations, I deliver work that fits right and feels good.</p>
+    </div>
+
+    <div class="section">
+      <h2>Tax Prep</h2>
+      <p>A good tax preparer changed my life once. Now I'm paying that forward. I'm working toward becoming a registered preparer — because taxes shouldn’t be overwhelming, and you deserve someone who actually listens.</p>
+    </div>
+
+    <div class="section">
+      <h2>Real Estate</h2>
+      <p>Licensed and experienced, currently working as a real estate assistant. Whether it's listings, contracts, or helping clients navigate the market — I bring clarity and commitment. Agent status is the next step, and I'll be ready.</p>
+    </div>
+
+    <div class="section contact">
+      <h2>Contact</h2>
+      <p>If you’d like to work together — on your hemline, your tax return, or your next home — just reach out.</p>
+      <p><strong>Email:</strong> <a href="mailto:your@email.com">your@email.com</a></p>
+      <!-- Optionally add phone or other contact method -->
+    </div>
+
+    <div class="section">
+      <p style="font-size: 0.85rem; color: #888;">Minimalist site, because clutter is overrated.</p>
+    </div>
+  </div>
+</body>
+</html>
